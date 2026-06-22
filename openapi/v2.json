@@ -3,241 +3,52 @@
     "schemas": {
       "Finding": {
         "properties": {
-          "registrant_city": {
-            "type": "string"
-          },
-          "city_name": {
-            "type": "string"
-          },
-          "registrant_zip": {
-            "type": "string"
-          },
-          "asset_value_numeric": {
-            "type": "string"
-          },
-          "metro_code": {
-            "type": "string"
-          },
-          "registry_tech_id": {
-            "type": "string"
-          },
-          "severity_numeric": {
-            "type": "string"
-          },
-          "finding_data_description": {
-            "type": "string"
-          },
-          "finding_subtype": {
-            "type": "string"
-          },
-          "continent_name": {
-            "type": "string"
-          },
-          "admin_email": {
-            "type": "string"
-          },
-          "auth_detected": {
-            "type": "string"
-          },
-          "admin_street": {
-            "type": "string"
-          },
-          "tech_name": {
-            "type": "string"
-          },
-          "tech_city": {
-            "type": "string"
-          },
-          "name_server": {
-            "type": "string"
-          },
-          "tech_phone": {
-            "type": "string"
-          },
-          "scan": {
-            "type": "string"
-          },
-          "finding_auto_comments": {
-            "type": "string"
-          },
-          "registrant_phone_ext": {
-            "type": "string"
-          },
-          "registrant_org": {
-            "type": "string"
-          },
-          "false_positive": {
-            "type": "string"
-          },
-          "country_name": {
-            "type": "string"
-          },
-          "last_seen": {
-            "type": "string"
-          },
-          "priority": {
-            "type": "string"
-          },
-          "hosting_provider": {
-            "type": "string"
-          },
-          "latitude": {
-            "type": "string"
-          },
-          "finding_type": {
-            "type": "string"
-          },
-          "registrant_name": {
-            "type": "string"
-          },
-          "registrant_phone": {
-            "type": "string"
-          },
-          "security_domain": {
-            "type": "string"
-          },
-          "vendor": {
-            "type": "string"
-          },
-          "postal_code": {
-            "type": "string"
-          },
           "domain_name": {
-            "type": "string"
-          },
-          "admin_phone": {
-            "type": "string"
-          },
-          "state_abbrev": {
-            "type": "string"
-          },
-          "finding_detail": {
-            "type": "string"
-          },
-          "tech_email": {
-            "type": "string"
-          },
-          "ip_address": {
-            "type": "string"
-          },
-          "analyst_status": {
-            "type": "string"
-          },
-          "tech_org": {
             "type": "string"
           },
           "registrar_id": {
             "type": "string"
           },
-          "expires_on": {
+          "country_name": {
             "type": "string"
           },
-          "registrar_abuse_email": {
+          "state_abbrev": {
             "type": "string"
           },
-          "finding": {
+          "admin_phone": {
             "type": "string"
           },
-          "registrar_iana": {
-            "type": "string"
-          },
-          "host_name": {
-            "type": "string"
-          },
-          "analysis_id": {
-            "type": "string"
-          },
-          "registrant_country": {
-            "type": "string"
-          },
-          "how_to_fix_it": {
-            "type": "string"
-          },
-          "finding_id": {
-            "type": "string"
-          },
-          "admin_city": {
-            "type": "string"
-          },
-          "form_field_types_detected": {
-            "type": "string"
-          },
-          "tech_zip": {
-            "type": "string"
-          },
-          "finding_context": {
-            "type": "string"
-          },
-          "auto_status": {
-            "type": "string"
-          },
-          "admin_zip": {
-            "type": "string"
-          },
-          "asset_value": {
-            "type": "string"
-          },
-          "admin_name": {
-            "type": "string"
-          },
-          "record_load_timestamp": {
-            "type": "string"
-          },
-          "registrant_email": {
-            "type": "string"
-          },
-          "admin_country": {
-            "type": "string"
-          },
-          "support_site": {
-            "type": "string"
-          },
-          "admin_phone_ext": {
-            "type": "string"
-          },
-          "who_should_fix_it": {
-            "type": "string"
-          },
-          "hosting_type": {
-            "type": "string"
-          },
-          "severity": {
-            "type": "string"
-          },
-          "registrar": {
-            "type": "string"
-          },
-          "longitude": {
-            "type": "string"
-          },
-          "industry": {
-            "type": "string"
-          },
-          "admin_org": {
-            "type": "string"
-          },
-          "is_web": {
-            "type": "string"
-          },
-          "service": {
-            "type": "string"
-          },
-          "finding_data_value": {
-            "type": "string"
-          },
-          "toe_id": {
+          "tech_org": {
             "type": "string"
           },
           "finding_extra_data_value": {
             "type": "string"
           },
-          "state_name": {
+          "security_domain": {
             "type": "string"
           },
-          "tech_street": {
+          "finding_id": {
             "type": "string"
           },
-          "registrar_abuse_phone": {
+          "tech_phone": {
+            "type": "string"
+          },
+          "who_should_fix_it": {
+            "type": "string"
+          },
+          "is_web": {
+            "type": "string"
+          },
+          "admin_country": {
+            "type": "string"
+          },
+          "finding": {
+            "type": "string"
+          },
+          "admin_name": {
+            "type": "string"
+          },
+          "industry": {
             "type": "string"
           },
           "registrar_expire_date": {
@@ -246,22 +57,211 @@
           "continent_code": {
             "type": "string"
           },
-          "security_criteria": {
+          "severity_numeric": {
             "type": "string"
           },
-          "registrant_street": {
+          "host_name": {
+            "type": "string"
+          },
+          "city_name": {
             "type": "string"
           },
           "shared_ip": {
             "type": "string"
           },
-          "tech_country": {
+          "tech_street": {
+            "type": "string"
+          },
+          "auto_status": {
+            "type": "string"
+          },
+          "registrar_abuse_phone": {
+            "type": "string"
+          },
+          "hosting_type": {
+            "type": "string"
+          },
+          "admin_org": {
+            "type": "string"
+          },
+          "finding_context": {
+            "type": "string"
+          },
+          "asset_value_numeric": {
+            "type": "string"
+          },
+          "record_load_timestamp": {
+            "type": "string"
+          },
+          "form_field_types_detected": {
+            "type": "string"
+          },
+          "finding_subtype": {
+            "type": "string"
+          },
+          "registrant_city": {
+            "type": "string"
+          },
+          "metro_code": {
+            "type": "string"
+          },
+          "state_name": {
             "type": "string"
           },
           "first_seen": {
             "type": "string"
           },
+          "longitude": {
+            "type": "string"
+          },
+          "support_site": {
+            "type": "string"
+          },
+          "priority": {
+            "type": "string"
+          },
+          "registry_tech_id": {
+            "type": "string"
+          },
+          "admin_zip": {
+            "type": "string"
+          },
+          "registrant_email": {
+            "type": "string"
+          },
+          "registrar_abuse_email": {
+            "type": "string"
+          },
+          "registrant_name": {
+            "type": "string"
+          },
+          "registrant_street": {
+            "type": "string"
+          },
+          "name_server": {
+            "type": "string"
+          },
+          "finding_data_value": {
+            "type": "string"
+          },
+          "auth_detected": {
+            "type": "string"
+          },
+          "finding_type": {
+            "type": "string"
+          },
+          "registrant_org": {
+            "type": "string"
+          },
+          "finding_data_description": {
+            "type": "string"
+          },
+          "analyst_status": {
+            "type": "string"
+          },
+          "registrant_phone": {
+            "type": "string"
+          },
+          "hosting_provider": {
+            "type": "string"
+          },
+          "tech_city": {
+            "type": "string"
+          },
+          "registrar_iana": {
+            "type": "string"
+          },
+          "admin_city": {
+            "type": "string"
+          },
+          "admin_phone_ext": {
+            "type": "string"
+          },
+          "admin_street": {
+            "type": "string"
+          },
+          "tech_name": {
+            "type": "string"
+          },
+          "finding_auto_comments": {
+            "type": "string"
+          },
+          "admin_email": {
+            "type": "string"
+          },
+          "registrant_country": {
+            "type": "string"
+          },
+          "service": {
+            "type": "string"
+          },
+          "toe_id": {
+            "type": "string"
+          },
+          "tech_email": {
+            "type": "string"
+          },
+          "how_to_fix_it": {
+            "type": "string"
+          },
+          "last_seen": {
+            "type": "string"
+          },
+          "asset_value": {
+            "type": "string"
+          },
+          "registrant_phone_ext": {
+            "type": "string"
+          },
+          "vendor": {
+            "type": "string"
+          },
+          "scan": {
+            "type": "string"
+          },
+          "finding_detail": {
+            "type": "string"
+          },
+          "severity": {
+            "type": "string"
+          },
+          "registrar": {
+            "type": "string"
+          },
           "country_iso_code": {
+            "type": "string"
+          },
+          "postal_code": {
+            "type": "string"
+          },
+          "continent_name": {
+            "type": "string"
+          },
+          "expires_on": {
+            "type": "string"
+          },
+          "security_criteria": {
+            "type": "string"
+          },
+          "false_positive": {
+            "type": "string"
+          },
+          "registrant_zip": {
+            "type": "string"
+          },
+          "analysis_id": {
+            "type": "string"
+          },
+          "tech_country": {
+            "type": "string"
+          },
+          "latitude": {
+            "type": "string"
+          },
+          "tech_zip": {
+            "type": "string"
+          },
+          "ip_address": {
             "type": "string"
           }
         },
