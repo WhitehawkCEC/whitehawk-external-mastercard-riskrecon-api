@@ -487,7 +487,7 @@
         "style": "form"
       },
       "StartDate": {
-        "description": "Filter results after the provided date string in format YYYY-MM-DD. Can't search back further than 1 month.",
+        "description": "Filter results after the provided date string in format YYYY-MM-DD. Can't search back further than 30 days.",
         "example": "2023-01-03",
         "explode": true,
         "in": "query",
